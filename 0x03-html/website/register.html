@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Register for coffee experiences and events at Buna & Beyond Café.">
+    <title>Register | Buna & Beyond Café</title>
+</head>
+<body>
+
+    <header>
+        <h1>Register at Buna & Beyond Café</h1>
+        <p>Where Ethiopian Tradition Meets Every Cup.</p>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="schedule.html">Schedule</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <section>
+            <h2>Registration Form</h2>
+            <p>Complete the form below to register for our café activities.</p>
+
+            <form action="/submit" method="post">
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname"
+                           minlength="3" maxlength="50" required>
+                    <br><br>
+
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required>
+                    <br><br>
+
+                    <label for="phone">Telephone:</label>
+                    <input type="tel" id="phone" name="phone">
+                    <br><br>
+
+                    <label for="birthdate">Date of Birth:</label>
+                    <input type="date" id="birthdate" name="birthdate"
+                           min="1900-01-01" max="2026-12-31">
+                    <br><br>
+
+                    <label for="guests">Number of Guests:</label>
+                    <input type="number" id="guests" name="guests"
+                           min="1" max="10">
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Account Information</legend>
+
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" name="username"
+                           pattern="[A-Za-z0-9]{4,16}"
+                           title="Enter 4 to 16 letters or numbers."
+                           required>
+                    <br><br>
+
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password"
+                           minlength="8" required>
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Choose Your Preferred Activity</legend>
+
+                    <input type="radio" id="coffee" name="activity"
+                           value="coffee-ceremony" required>
+                    <label for="coffee">Coffee Ceremony</label>
+                    <br>
+
+                    <input type="radio" id="tasting" name="activity"
+                           value="coffee-tasting">
+                    <label for="tasting">Coffee Tasting</label>
+                    <br>
+
+                    <input type="radio" id="workshop" name="activity"
+                           value="workshop">
+                    <label for="workshop">Coffee Workshop</label>
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Additional Preferences</legend>
+
+                    <input type="checkbox" id="newsletter"
+                           name="newsletter" value="yes">
+                    <label for="newsletter">Receive café news and updates</label>
+                    <br><br>
+
+                    <input type="checkbox" id="agreement"
+                           name="agreement" value="yes" required>
+                    <label for="agreement">
+                        I agree to the registration conditions.
+                    </label>
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Additional Details</legend>
+
+                    <label for="visit">Choose Your Visit Type:</label>
+                    <select id="visit" name="visit" required>
+                        <option value="">Select an option</option>
+                        <option value="individual">Individual Visit</option>
+                        <option value="family">Family Visit</option>
+                        <option value="group">Group Visit</option>
+                        <option value="educational">Educational Visit</option>
+                    </select>
+                    <br><br>
+
+                    <label for="message">Your Message:</label>
+                    <br>
+                    <textarea id="message" name="message"
+                              rows="5" maxlength="500"></textarea>
+                </fieldset>
+
+                <br>
+
+                <button type="submit">Submit Registration</button>
+                <button type="reset">Reset Form</button>
+
+            </form>
+        </section>
+
+        <section>
+            <h2>Search Our Café</h2>
+
+            <form action="/search" method="get">
+                <label for="search">Search activities:</label>
+                <input type="search" id="search" name="q">
+                <button type="submit">Search</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Buna &amp; Beyond Café. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
