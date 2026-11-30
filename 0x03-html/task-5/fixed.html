@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accessible Information Page</title>
+<meta name="description" content="Information about our café.">
+</head>
+<body>
+<a href="#main-content">Skip to main content</a>
+<header>
+<h1>Welcome</h1>
+<nav aria-label="Main navigation">
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+</nav>
+</header>
+<main id="main-content">
+<section>
+<h2>About Us</h2>
+<p>Important information about our café.</p>
+<img src="../website/images/coffee-beans.jpg" alt="Coffee beans" width="300">
+<a href="about.html">Read about our café</a>
+<form>
+<label for="name">Name:</label>
+<input type="text" id="name" name="name" required>
+<label for="updates">Receive updates:</label>
+<input type="checkbox" id="updates" name="updates">
+<button type="submit">Submit</button>
+</form>
+<table>
+<caption>Café activities</caption>
+<thead><tr><th scope="col">Name</th><th scope="col">Activity</th></tr></thead>
+<tbody><tr><td>Guest</td><td>Coffee tasting</td></tr></tbody>
+</table>
+<iframe src="https://example.com" title="Example information website"></iframe>
+</section>
+</main>
+<footer><p>© 2026 Buna &amp; Beyond Café</p></footer>
+</body>
+</html>
