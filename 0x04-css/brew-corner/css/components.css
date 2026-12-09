@@ -1,0 +1,82 @@
+.hero {
+    height: 200px;
+    background-image: url("../images/coffee-machine.jpg");
+    background-size: cover;
+    background-position: center;
+    border-bottom: 5px solid var(--color-accent);
+}
+
+main {
+    padding: var(--space-md);
+}
+
+main section {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+main section > h2 {
+    text-align: center;
+    color: var(--color-primary);
+    margin-top: var(--space-md);
+    margin-bottom: var(--space-md);
+}
+
+.card {
+    background-color: var(--color-bg);
+    margin: var(--space-sm) 0;
+    border-radius: var(--radius-md);
+    box-shadow: 0 6px 18px rgba(55, 42, 34, 0.15);
+    overflow: hidden;
+}
+
+.card--featured {
+    border: 3px solid var(--color-accent);
+    background-color: var(--color-bg);
+}
+
+.card__title {
+    margin-top: var(--space-sm);
+    margin-bottom: 0.5rem;
+}
+
+.card p {
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.price {
+    color: var(--color-primary);
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.avatar {
+    width: 120px;
+    height: 120px;
+    background-image: url("../images/latte-art.jpg");
+    background-position: center;
+    background-color: var(--color-accent);
+    border-radius: 50%;
+    border: 3px solid var(--color-accent);
+    margin: 0 auto;
+}
+
+.specials {
+    height: 120px;
+    border: 2px solid var(--color-primary);
+    border-radius: var(--radius-md);
+    overflow: auto;
+    padding: var(--space-sm);
+    background-color: var(--color-bg);
+    line-height: 1.7;
+}
+
+.specials p {
+    margin-top: 0;
+    color: var(--color-text);
+}
+
+footer {
+    margin-top: var(--space-md);
+}
