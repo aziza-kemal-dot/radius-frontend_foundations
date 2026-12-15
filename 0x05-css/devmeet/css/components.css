@@ -1,0 +1,73 @@
+.hero {
+    height: 240px;
+    background-image: linear-gradient(135deg, hsl(215, 45%, 25%), #e0a458);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: var(--radius-md);
+    margin-bottom: var(--space-lg);
+}
+
+.hero__title {
+    color: white;
+    font-size: 2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.card {
+    background-color: white;
+    padding: var(--space-md);
+    border: 1px solid #e0a458;
+    border-radius: var(--radius-md);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    margin: var(--space-md) 0;
+}
+
+.card__title {
+    color: var(--color-primary);
+    font-size: 1.25rem;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.card__avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background-color: var(--color-primary);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+.schedule-wrap {
+    height: 200px;
+    border: 1px solid var(--color-primary);
+    overflow: auto;
+    border-radius: var(--radius-md);
+}
+
+.schedule {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.schedule th,
+.schedule td {
+    padding: var(--space-sm);
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.schedule th {
+    background-color: var(--color-primary);
+    color: white;
+}

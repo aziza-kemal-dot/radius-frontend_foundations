@@ -1,65 +1,79 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DevMeet | Developer Event</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/tokens.css">
     <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
 </head>
 <body>
 
-    <div class="page">
+<div class="page">
 
-        <header class="page__header">
-            <nav class="nav">
-                <a href="index.html" class="nav__link">Home</a>
-                <a href="#speakers" class="nav__link">Speakers</a>
-                <a href="register.html" class="nav__link">Register</a>
-            </nav>
-        </header>
+    <header class="page__header">
+        <nav class="nav">
+            <a href="index.html" class="nav__link">Home</a>
+            <a href="#speakers" class="nav__link">Speakers</a>
+            <a href="register.html" class="nav__link">Register</a>
+        </nav>
+    </header>
 
-        <main class="page__main">
+    <main class="page__main">
 
-            <section id="about">
-                <h1>Welcome to DevMeet</h1>
-                <p>
-                    DevMeet is an event where developers come together
-                    to learn, share ideas and connect with other people
-                    interested in technology.
-                </p>
-            </section>
+        <section class="hero">
+            <h1 class="hero__title">Welcome to DevMeet</h1>
+        </section>
 
-            <section id="speakers">
-                <h2>Our Speakers</h2>
+        <section id="about">
+            <h2>About DevMeet</h2>
+            <p>
+                DevMeet is an event where developers come together
+                to learn, share ideas and connect with other people
+                interested in technology.
+            </p>
+        </section>
 
-                <article class="card">
-                    <h3 class="card__title">Abel Tesfaye</h3>
-                    <p>Web developer sharing modern frontend development skills.</p>
-                </article>
+        <section id="speakers">
+            <h2>Our Speakers</h2>
 
-                <article class="card">
-                    <h3 class="card__title">Sara Ahmed</h3>
-                    <p>Software engineer discussing problem-solving and coding.</p>
-                </article>
+            <article class="card">
+                <div class="card__avatar">AT</div>
+                <h3 class="card__title">Abel Tesfaye</h3>
+                <p>Web developer sharing modern frontend development skills.</p>
+            </article>
 
-                <article class="card">
-                    <h3 class="card__title">Daniel Bekele</h3>
-                    <p>UI designer explaining user-friendly website design.</p>
-                </article>
+            <article class="card">
+                <div class="card__avatar">SA</div>
+                <h3 class="card__title">Sara Ahmed</h3>
+                <p>Software engineer discussing problem-solving and coding.</p>
+            </article>
 
-                <article class="card">
-                    <h3 class="card__title">Mimi Kebede</h3>
-                    <p>Technology enthusiast discussing the future of technology.</p>
-                </article>
-            </section>
+            <article class="card">
+                <div class="card__avatar">DB</div>
+                <h3 class="card__title">Daniel Bekele</h3>
+                <p>UI designer explaining user-friendly website design.</p>
+            </article>
 
-            <section id="schedule">
-                <h2>Event Schedule</h2>
+            <article class="card">
+                <div class="card__avatar">MK</div>
+                <h3 class="card__title">Mimi Kebede</h3>
+                <p>Technology enthusiast discussing the future of technology.</p>
+            </article>
+        </section>
 
+        <section id="schedule">
+            <h2>Event Schedule</h2>
+
+            <div class="schedule-wrap">
                 <table class="schedule">
                     <caption>DevMeet Event Schedule</caption>
-
                     <thead>
                         <tr>
                             <th scope="col">Time</th>
@@ -67,26 +81,22 @@
                             <th scope="col">Speaker</th>
                         </tr>
                     </thead>
-
                     <tbody>
                         <tr>
                             <td>9:00 AM</td>
                             <td>Opening Session</td>
                             <td>Abel Tesfaye</td>
                         </tr>
-
                         <tr>
                             <td>10:00 AM</td>
                             <td>Frontend Development</td>
                             <td>Sara Ahmed</td>
                         </tr>
-
                         <tr>
                             <td>11:00 AM</td>
                             <td>UI Design</td>
                             <td>Daniel Bekele</td>
                         </tr>
-
                         <tr>
                             <td>12:00 PM</td>
                             <td>Closing Session</td>
@@ -94,22 +104,21 @@
                         </tr>
                     </tbody>
                 </table>
-            </section>
+            </div>
+        </section>
 
-        </main>
+    </main>
 
-        <aside class="page__sidebar">
-            <h2>Event Venue</h2>
-            <p>DevMeet Technology Center</p>
-            <p>Addis Ababa, Ethiopia</p>
-        </aside>
+    <aside class="page__sidebar">
+        <h2>Event Venue</h2>
+        <p>DevMeet Technology Center</p>
+        <p>Addis Ababa, Ethiopia</p>
+    </aside>
 
-        <footer class="page__footer">
-            <p>&copy; 2026 DevMeet. All rights reserved.</p>
-        </footer>
+    <footer class="page__footer">
+        <p>&copy; 2026 DevMeet. All rights reserved.</p>
+    </footer>
 
-    </div>
-
+</div>
 </body>
 </html>
-
