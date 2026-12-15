@@ -19,13 +19,35 @@
     letter-spacing: 0.05em;
 }
 
+.hero__title::before {
+    content: "“";
+    margin-right: 0.15em;
+}
+
 .card {
+    position: relative;
     background-color: white;
     padding: var(--space-md);
     border: 1px solid #e0a458;
     border-radius: var(--radius-md);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
     margin: var(--space-md) 0;
+}
+
+.card--featured {
+    border: 2px solid var(--color-accent);
+}
+
+.card__badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: var(--color-accent);
+    color: var(--color-primary);
+    padding: 0.3rem 0.7rem;
+    border-radius: var(--radius-md);
+    font-size: 0.8rem;
+    font-weight: 700;
 }
 
 .card__title {
@@ -70,4 +92,17 @@
 .schedule th {
     background-color: var(--color-primary);
     color: white;
+}
+
+.schedule tbody tr:nth-child(even) {
+    background-color: #f2e8d9;
+}
+
+.schedule tbody tr:first-child {
+    font-weight: 700;
+}
+
+.form__label--required::after {
+    content: " *";
+    color: #c0392b;
 }
